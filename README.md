@@ -42,17 +42,6 @@ I'm a Computer Science student who enjoys understanding how systems work behind 
 - Build reliable, scalable applications
 - Work on real-world projects and contribute to open source
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=moatazwaelsaber&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moatazwaelsaber&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
-</div>
-
----
-
-<div align="center">
-
 💙 **Learn. Build. Improve. Repeat.**
 
 </div>
